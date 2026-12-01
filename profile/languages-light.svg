@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 220" width="495" height="220" role="img" aria-labelledby="title">
-  <title id="title">Most used languages: HTML 50.0%, C 20.0%, JavaScript 10.4%, C++ 7.2%, CSS 3.2%, C# 2.8%, Other 6.5%.</title>
+  <title id="title">Most used languages: HTML 48.4%, C 19.3%, JavaScript 11.1%, C++ 6.9%, CSS 3.1%, Python 2.9%, Other 8.3%.</title>
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0071e3"/>
@@ -11,26 +11,26 @@
   <clipPath id="bar"><rect x="28" y="64" width="439" height="12" rx="6"/></clipPath>
   <rect x="28" y="64" width="439" height="12" rx="6" fill="#e8e8ed"/>
   <g clip-path="url(#bar)">
-    <rect x="28.0" y="64" width="219.4" height="12" fill="#e34c26"/>
-    <rect x="247.4" y="64" width="87.6" height="12" fill="#555555"/>
-    <rect x="335.0" y="64" width="45.5" height="12" fill="#f1e05a"/>
-    <rect x="380.6" y="64" width="31.6" height="12" fill="#f34b7d"/>
-    <rect x="412.1" y="64" width="14.1" height="12" fill="#663399"/>
-    <rect x="426.2" y="64" width="12.1" height="12" fill="#7355dd"/>
-    <rect x="438.3" y="64" width="28.7" height="12" fill="#8e8e93"/>
+    <rect x="28.0" y="64" width="212.4" height="12" fill="#e34c26"/>
+    <rect x="240.4" y="64" width="84.6" height="12" fill="#555555"/>
+    <rect x="325.0" y="64" width="48.9" height="12" fill="#f1e05a"/>
+    <rect x="373.9" y="64" width="30.5" height="12" fill="#f34b7d"/>
+    <rect x="404.4" y="64" width="13.6" height="12" fill="#663399"/>
+    <rect x="418.0" y="64" width="12.5" height="12" fill="#3572A5"/>
+    <rect x="430.5" y="64" width="36.5" height="12" fill="#8e8e93"/>
   </g>
   <circle cx="34" cy="106" r="6" fill="#e34c26"/>
-  <text x="48" y="110" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">HTML <tspan fill="#515156">50.0%</tspan></text>
+  <text x="48" y="110" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">HTML <tspan fill="#515156">48.4%</tspan></text>
   <circle cx="256" cy="106" r="6" fill="#555555"/>
-  <text x="270" y="110" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">C <tspan fill="#515156">20.0%</tspan></text>
+  <text x="270" y="110" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">C <tspan fill="#515156">19.3%</tspan></text>
   <circle cx="34" cy="132" r="6" fill="#f1e05a"/>
-  <text x="48" y="136" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">JavaScript <tspan fill="#515156">10.4%</tspan></text>
+  <text x="48" y="136" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">JavaScript <tspan fill="#515156">11.1%</tspan></text>
   <circle cx="256" cy="132" r="6" fill="#f34b7d"/>
-  <text x="270" y="136" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">C++ <tspan fill="#515156">7.2%</tspan></text>
+  <text x="270" y="136" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">C++ <tspan fill="#515156">6.9%</tspan></text>
   <circle cx="34" cy="158" r="6" fill="#663399"/>
-  <text x="48" y="162" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">CSS <tspan fill="#515156">3.2%</tspan></text>
-  <circle cx="256" cy="158" r="6" fill="#7355dd"/>
-  <text x="270" y="162" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">C# <tspan fill="#515156">2.8%</tspan></text>
+  <text x="48" y="162" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">CSS <tspan fill="#515156">3.1%</tspan></text>
+  <circle cx="256" cy="158" r="6" fill="#3572A5"/>
+  <text x="270" y="162" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">Python <tspan fill="#515156">2.9%</tspan></text>
   <circle cx="34" cy="184" r="6" fill="#8e8e93"/>
-  <text x="48" y="188" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">Other <tspan fill="#515156">6.5%</tspan></text>
+  <text x="48" y="188" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1d1d1f">Other <tspan fill="#515156">8.3%</tspan></text>
 </svg>
